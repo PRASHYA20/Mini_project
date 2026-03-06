@@ -1,0 +1,5 @@
+{
+ "db_name": "nba_db",
+ "db_password": "nba@2024",
+ "db_type": "mariadb"
+}

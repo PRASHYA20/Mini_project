@@ -1,0 +1,21 @@
+{
+    "frappe": {
+        "resolution": {
+            "commit_hash": null,
+            "branch": null
+        },
+        "required": [],
+        "idx": 1,
+        "version": "15.101.5"
+    },
+    "nba_accreditation": {
+        "is_repo": true,
+        "resolution": {
+            "commit_hash": "f670d6b4c394b3b60aff709d7b101801516285c8",
+            "branch": "develop"
+        },
+        "required": [],
+        "idx": 2,
+        "version": "0.0.1"
+    }
+}

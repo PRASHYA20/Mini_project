@@ -1,0 +1,11 @@
+*.pyc
+*.pyo
+*.orig
+*.log
+*.swp
+__pycache__/
+.DS_Store
+dist/
+build/
+*.egg-info/
+.bench/
