@@ -1,4 +1,5 @@
 {
+ "allow_tests": true,
  "db_name": "nba_accreditation",
  "db_password": "nba@2024",
  "db_type": "mariadb",
